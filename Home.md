@@ -8,7 +8,9 @@ We approach these complex problems by integrating methods from various disciplin
 
 Whether you're a prospective student, fellow researcher, or simply an interested visitor, we invite you to explore our research, meet our team, and join us in our quest to decode the complexity of human social behavior.
 
-![](https://https://raw.githubusercontent.com/SocialComplexityLab/ResearchGroup/7cb76c933ee43ac9c619599a73e0472e7de28e17/IMG_0037.JPG) 
+![Histograms](https://raw.githubusercontent.com/suneman/socialdata2022/main/files/conditional.png "histograms")
+
+![the group](https://https://raw.githubusercontent.com/SocialComplexityLab/ResearchGroup/main/7cb76c933ee43ac9c619599a73e0472e7de28e17/IMG_0037.JPG "group") 
 
 
 Finally, if you wonder why the website is so minimal (and terrible), it's because we're busy writing papers or perfecting work / life balance instead of making fancy websites.
