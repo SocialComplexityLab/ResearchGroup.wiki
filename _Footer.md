@@ -1,0 +1,1 @@
+All content has been lovingly handcrafted by human beings in 2023.
