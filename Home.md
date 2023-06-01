@@ -4,13 +4,13 @@ Welcome to the Social Complexity Lab, an international and interdisciplinary res
 
 Our primary focus lies in unraveling the mysteries of human behavior. We strive to answer questions such as: What factors influence where we choose to live? How do modern technologies like smartphones affect our sleep patterns? How does a global event like a pandemic alter our behavior?
 
-
-
 We approach these complex problems by integrating methods from various disciplines. Our research combines the quantitative techniques of physics and computer science with the nuanced understanding of human behavior provided by computational sociology. This blend allows us to analyze complex social phenomena from a multidimensional perspective. Through our research, we aim to contribute to the fields of social science, physics, and computer science, ultimately fostering a deeper comprehension of how we humans navigate our social landscape.
 
 Whether you're a prospective student, fellow researcher, or simply an interested visitor, we invite you to explore our research, meet our team, and join us in our quest to decode the complexity of human social behavior.
 
-Also, if you wonder why the website is so terrible, it's because we're busy writing papers or perfecting work / life balance.
+![https://github.com/SocialComplexityLab/ResearchGroup/blob/7cb76c933ee43ac9c619599a73e0472e7de28e17/IMG_0037.JPG](image.png) 
+
+Finally, if you wonder why the website is so minimal (and terrible), it's because we're busy writing papers or perfecting work / life balance instead of making fancy websites.
 
 
 
