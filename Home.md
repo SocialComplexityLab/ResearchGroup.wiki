@@ -1,6 +1,6 @@
 ### About
 
-Welcome to the Social Complexity Lab, an international and interdisciplinary research group composed of 14 dedicated researchers hailing from eight diverse countries. Our team spans the academic spectrum, with members at all levels, from ambitious Master's students to seasoned professors. We are united in our pursuit of understanding the intricate dynamics of human behavior and interaction.
+Welcome to the Social Complexity Lab, an interdisciplinary research group which spans the academic spectrum with members at all levels, from Master's student to professor. We are united in our pursuit of understanding the intricate dynamics of human behavior and interaction.
 
 Our primary focus lies in unraveling the mysteries of human behavior. We strive to answer questions such as: What factors influence where we choose to live? How do modern technologies like smartphones affect our sleep patterns? How does a global event like a pandemic alter our behavior?
 
