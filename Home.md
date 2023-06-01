@@ -2,9 +2,15 @@ This is the minimal website for the Social Complexity Lab
 
 ### About
 
-Have you wondered how we choose where to live? How smartphones dictate our sleeping patterns? Why the pandemic changed our behavior? In the *Social Complexity Lab* we research how humans interact with each other and the world—by combining methods from computational sociology, physics, and computer science. We are 14 researchers from 8 countries and many disciplines, ranging from Master’s student to professor. 
+Welcome to the Social Complexity Lab, an international and interdisciplinary research group composed of 14 dedicated researchers hailing from eight diverse countries. Our team spans the academic spectrum, with members at all levels, from ambitious Master's students to seasoned professors. We are united in our pursuit of understanding the intricate dynamics of human behavior and interaction.
 
-If you wonder why the website is so terrible, it's because we're busy writing papers or .
+Our primary focus lies in unraveling the mysteries of human behavior. We strive to answer questions such as: What factors influence where we choose to live? How do modern technologies like smartphones affect our sleep patterns? How does a global event like a pandemic alter our behavior?
+
+We approach these complex problems by integrating methods from various disciplines. Our research combines the quantitative techniques of physics and computer science with the nuanced understanding of human behavior provided by computational sociology. This blend allows us to analyze complex social phenomena from a multidimensional perspective. Through our research, we aim to contribute to the fields of social science, physics, and computer science, ultimately fostering a deeper comprehension of how we humans navigate our social landscape.
+
+Whether you're a prospective student, fellow researcher, or simply an interested visitor, we invite you to explore our research, meet our team, and join us in our quest to decode the complexity of human social behavior.
+
+Also, if you wonder why the website is so terrible, it's because we're busy writing papers or perfecting work / life balance.
 
 
 
