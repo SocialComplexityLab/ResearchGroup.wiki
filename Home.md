@@ -13,7 +13,21 @@ Whether you're a prospective student, fellow researcher, or simply an interested
 
 Finally, if you wonder why the website is so minimal (and terrible), it's because we're busy writing papers or perfecting work / life balance instead of making fancy websites.
 
+### Group Members
 
+* Benjamin F Maier, PostDoc
+* Federico Dellusu, PhD Student
+* Germans Savcisens, PhD Student
+* Jonas Lybker Juul, Postdoc
+* Josefine Bohr Brask, Postdoc
+* Kelton Minor, Visiting Postdoc (Columbia)
+* Lasse Mohr Mikkelsen, PhD Student
+* Laura Alessandretti, Assistant Professor
+* Léo Nicolas René Meynent, Visiting Master's Student (EPFL)
+* Louis Boucherie, PhD Student
+* Peter Edsberg Mølgaard, PhD Student
+* Silvia De Sojo Caso, PhD Student
+* Sune Lehmann, Professor
 
 
 
