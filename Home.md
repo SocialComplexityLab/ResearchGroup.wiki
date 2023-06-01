@@ -24,6 +24,7 @@ Finally, if you wonder why the website is so minimal (and terrible), it's becaus
 * Lasse Mohr Mikkelsen, PhD Student
 * Laura Alessandretti, Assistant Professor
 * Léo Nicolas René Meynent, Visiting Master's Student (EPFL)
+* Leonie Neuhäuser, Visiting PhD Student (University of Aachen)
 * Louis Boucherie, PhD Student
 * Peter Edsberg Mølgaard, PhD Student
 * Silvia De Sojo Caso, PhD Student
