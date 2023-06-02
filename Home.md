@@ -15,9 +15,8 @@ Finally, if you wonder why the website is so minimal (and terrible), it's becaus
 
 ### Group Members
 
-
 * [Benjamin F Maier](https://benmaier.org/), Postdoc
-* [Federico Dellusu](https://orbit.dtu.dk/en/persons/federico-delussu), PhD Student
+* [Federico Delussu](https://orbit.dtu.dk/en/persons/federico-delussu), PhD Student
 * [Germans Savcisens](https://carlomarxdk.github.io/portfolio/), PhD Student
 * [Jonas Lybker Juul](https://jonassjuul.github.io/), Postdoc
 * [Josefine Bohr Brask](https://orbit.dtu.dk/en/persons/josefine-bohr-brask), Postdoc
