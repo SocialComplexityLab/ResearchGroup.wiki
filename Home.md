@@ -15,21 +15,22 @@ Finally, if you wonder why the website is so minimal (and terrible), it's becaus
 
 ### Group Members
 
-* Benjamin F Maier, PostDoc
-* Federico Dellusu, PhD Student
-* Germans Savcisens, PhD Student
-* Jonas Lybker Juul, Postdoc
-* Josefine Bohr Brask, Postdoc
-* Kelton Minor, Visiting Postdoc (Columbia)
-* Lasse Mohr Mikkelsen, PhD Student
-* Laura Alessandretti, Assistant Professor
-* Léo Nicolas René Meynent, Visiting Master's Student (EPFL)
-* Leonie Neuhäuser, Visiting PhD Student (University of Aachen)
-* Louis Boucherie, PhD Student
-* Peter Edsberg Mølgaard, PhD Student
-* Silvia De Sojo Caso, PhD Student
-* Sune Lehmann, Professor
 
+* [Benjamin F Maier](https://benmaier.org/), Postdoc
+* [Federico Dellusu](https://orbit.dtu.dk/en/persons/federico-delussu), PhD Student
+* [Germans Savcisens](https://carlomarxdk.github.io/portfolio/), PhD Student
+* [Jonas Lybker Juul](https://jonassjuul.github.io/), Postdoc
+* [Josefine Bohr Brask](https://orbit.dtu.dk/en/persons/josefine-bohr-brask), Postdoc
+* [Kelton Minor](https://www.researchgate.net/profile/Kelton-Minor), Visiting Postdoc (Columbia)
+* [Lasse Mohr Mikkelsen](https://orbit.dtu.dk/en/persons/lasse-mohr-mikkelsen), PhD Student
+* [Laura Alessandretti](http://laura.alessandretti.com/), Assistant Professor
+* [Léo Meynent](https://www.linkedin.com/in/leo-meynent), Visiting Master's Student (EPFL)
+* [Leonie Neuhäuser](https://leonieneuhaeuser.netlify.app/), Visiting PhD Student (University of Aachen)
+* [Louis Boucherie](https://orbit.dtu.dk/en/persons/louis-claude-bernard-oliver-boucherie), PhD Student
+* [Peter Edsberg Møllgaard](https://orbit.dtu.dk/en/persons/peter-edsberg-m%C3%B8llgaard), PhD Student
+* [Silvia De Sojo Caso](https://orbit.dtu.dk/en/persons/silvia-de-sojo-caso), PhD Student
+* [Sune Lehmann](https://sunelehmann.com/), Professor
 
+(In alphabetical order of given names)
 
 
