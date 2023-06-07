@@ -70,8 +70,11 @@ This is a combined list of publications that we authored or co-authored. If you'
   Thyge Enggaard, August Lohse, Morten Axel Pedersen, Sune Lehmann  
   arXiv preprint arXiv:2302.05657
 - [A Sustainable West? Analyzing Clusters of Public Opinion in Sustainability Western Discourses in a Collection of Multilingual Newspapers (1999-2018)](https://orbit.dtu.dk/en/publications/a-sustainable-west-analyzing-clusters-of-public-opinion-in-sustai)  
-  Germans Savcisens, Elena Fernández Fernández  
+  Elena Fernández Fernández, Germans Savcisens  
   Digital Humanities in the Nordic and Baltic Countries 2023: Sustainability …
+- [Using Sequences of Life-events to Predict Human Lives](https://doi.org/10.21203/rs.3.rs-2975478/v1)  
+  Germans Savcisens, Tina Eliassi-Rad, Lars Kai Hansen, Laust Mortensen, Lau Lilleholt, Anna Rogers, Ingo Zettler, Sune Lehmann  
+  Preprint on Research Square
 - [The limits of human mobility traces to predict the spread of COVID-19](https://arxiv.org/abs/2301.03960)  
   Federico Delussu, Michele Tizzoni, Laetitia Gauvin  
   arXiv preprint arXiv:2301.03960
